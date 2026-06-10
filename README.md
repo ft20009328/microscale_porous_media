@@ -5,7 +5,7 @@ micro-scale porous polymer thin films, with full **Fresnel reflection /
 Snell refraction / Beer–Lambert absorption** physics at every pore–matrix
 interface.
 
-**Key scientific result:** the quasi-2D theorem — for columnar (extruded)
+**Key scientific result:** the quasi-2D theorem for columnar (extruded)
 pore morphologies with periodic z boundary conditions, the full 3D
 simulation matches the 2D simulation within **±1.24%** across 350–700 nm,
 validating the use of fast 2D solvers for thin-film transmittance.
