@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Results — regenerable, never commit
+results/*
+!results/.gitkeep
+
+# Large raw data (keep the small committed .npy media; ignore big ones)
+*.hdf5
+*.h5
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
